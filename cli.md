@@ -28,7 +28,7 @@ Using ProxSpace to build the CLI is the easiest and most comfortable way to get 
 
 6. Run the command `.\runme64.bat`. After successful completion, you should be dropped to the `pm3 ~ $` shell.
 
-7. Clone the Repository by typing `git clone https://github.com/RfidResearchGroup/ChameleonUltra.git`
+7. Clone the Repository by typing `git clone https://github.com/ChameleonUltra/ChameleonUltra.git`
 
 8. Now go into the newly created folder with `cd ChameleonUltra/software/src`
 
@@ -76,7 +76,7 @@ Building natively is a bit more advanced and not recommended for beginners
 
 5. Download and install [python](https://www.python.org/downloads/). When asked, add to your path (small checkbox in the bottom left). Python 3.9 or above is required.
 
-6. Choose a suitable location and open a terminal. Clone the repository with `git clone https://github.com/RfidResearchGroup/ChameleonUltra.git`
+6. Choose a suitable location and open a terminal. Clone the repository with `git clone https://github.com/ChameleonUltra/ChameleonUltra.git`
 
 7. Change into the binaries folder with `cd ChameleonUltra/software/src`
 
@@ -127,7 +127,7 @@ Run the following script to clone the Repository, compile the tools and install 
 ```sh
 #!/bin/bash
 
-git clone https://github.com/RfidResearchGroup/ChameleonUltra.git
+git clone https://github.com/ChameleonUltra/ChameleonUltra.git
 (
   cd ChameleonUltra/software/src
   mkdir -p out

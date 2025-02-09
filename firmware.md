@@ -2,7 +2,7 @@
 
 The Chameleon flash contains several parts: the bootloader and its settings, the application, the user data and the SoftDevice.
 
-NOTE: If you are a developer searching for the building instructions, look into [development](./development.md)
+NOTE: If you are a developer searching for the building instructions, look into [[development|development]]
 
 ## The Bootloader
 
@@ -40,7 +40,7 @@ You can then perform firmware upgrades either via a GUI or the command line:
 
 3. Install the "device" toolkit by running `nrfutil install device`
 
-4. Download the Chameleon firmware from [GitHub](https://github.com/RfidResearchGroup/ChameleonUltra/releases). At the moment it is better to take the *Development release* but beware bugs can occur. Choose `ultra-dfu-app.zip` for the Ultra or the Devkit, and `lite-dfu-app.zip` for the Lite.
+4. Download the Chameleon firmware from [GitHub](https://github.com/ChameleonUltra/ChameleonUltra/releases). At the moment it is better to take the *Development release* but beware bugs can occur. Choose `ultra-dfu-app.zip` for the Ultra or the Devkit, and `lite-dfu-app.zip` for the Lite.
 
 5. Put your Chameleon into DFU mode and install the firmware with the following command: `nrfutil device program --firmware ultra-dfu-app.zip --traits nordicDfu` (keep in mind to change the filename if you are using a Lite).
 
